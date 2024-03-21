@@ -1,4 +1,4 @@
-# Welcome to the wiki page about WebWinTerminal.
+# Wiki WebWinTerminal
 
 Although most of the commands in this project are commands from the real Windows (or rather Terminal), some people don't know, or don't even know that Terminal exists. So I think this wiki will improve the situation a bit. 
 
