@@ -13,6 +13,6 @@ First of all, I recommend writing the `help` command to learn all the commands t
 
 Example:
 
-`color fc` - sets a light red foreground on a bright white background!
+`COLOR fc` - sets a light red foreground on a bright white background!
 
 [You can see the terminal in the click by going to the web subdomain of my site for this project](https://wwt.dimayastrebov.website).
