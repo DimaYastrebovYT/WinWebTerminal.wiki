@@ -9,7 +9,7 @@ Although most of the commands in this project are commands from the real Windows
 
 If you know the Windows Terminal like the back of your hand, you won't need this wiki.
 
-First of all, I recommend writing the `help` command to learn all the commands that currently exist.
+First of all, I recommend writing the `HELP` command to learn all the commands that currently exist.
 
 Example:
 
